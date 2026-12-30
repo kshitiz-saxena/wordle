@@ -5,8 +5,7 @@ let guessesRemaining = NUMBER_OF_GUESSES;
 let currentGuess = [];
 let nextLetter = 0;
 let popupCloseAction = null;
-//let rightGuessString = WORDS[Math.floor(Math.random() * WORDS.length)]
-let rightGuessString = "apple"
+let rightGuessString = WORDS[Math.floor(Math.random() * WORDS.length)];
 
 console.log(rightGuessString)
 
